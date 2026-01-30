@@ -21,5 +21,8 @@
   "homepage": "https://github.com/EddieJohanssonn3000/Im-a-teapot#readme",
   "devDependencies": {
     "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "inquire": "^0.4.8"
   }
 }
