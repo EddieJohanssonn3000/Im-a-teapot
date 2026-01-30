@@ -23,6 +23,11 @@
     "nodemon": "^3.1.11"
   },
   "dependencies": {
-    "inquire": "^0.4.8"
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "figlet": "^1.10.0",
+    "inquire": "^0.4.8",
+    "node-fetch": "^3.3.2",
+    "ora": "^9.1.0"
   }
 }
