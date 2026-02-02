@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Vilken statuskod betyder 'Not Found'?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "301 Moved Permanently", "value": "301" }
+        ],
+        "answer": "404"
+    },
+    {
+        "question": "Vilken statuskod betyder 'I'm a Teapot'?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "418 I'm a Teapot", "value": "418" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "204 No Content", "value": "204" }
+        ],
+        "answer": "418"
+    },
+    {
+        "question": "Vilken statuskod betyder att servern lyckades?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "400 Bad Request", "value": "400" }
+        ],
+        "answer": "200"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Bad Request'?",
+        "choices": [
+            { "name": "400 Bad Request", "value": "400" },
+            { "name": "401 Unauthorized", "value": "401" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "404 Not Found", "value": "404" }
+        ],
+        "answer": "400"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Unauthorized'?",
+        "choices": [
+            { "name": "401 Unauthorized", "value": "401" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" }
+        ],
+        "answer": "401"
+    },
+    {
+        "question": "Vilken statuskod skulle ett monster på webben använda?",
+        "choices": [
+            { "name": "418 I'm a Teapot", "value": "418" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "200 OK", "value": "200" }
+        ],
+        "answer": "418"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Forbidden'?",
+        "choices": [
+            { "name": "401 Unauthorized", "value": "401" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "200 OK", "value": "200" }
+        ],
+        "answer": "403"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Internal Server Error'?",
+        "choices": [
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "502 Bad Gateway", "value": "502" },
+            { "name": "503 Service Unavailable", "value": "503" },
+            { "name": "504 Gateway Timeout", "value": "504" }
+        ],
+        "answer": "500"
+    },
+    {
+        "question": "Vilken statuskod skulle du få om servern sa 'Jag behöver kaffe först'?",
+        "choices": [
+            { "name": "418 I'm a Teapot", "value": "418" },
+            { "name": "503 Service Unavailable", "value": "503" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "200 OK", "value": "200" }
+        ],
+        "answer": "418"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Moved Permanently'?",
+        "choices": [
+            { "name": "301 Moved Permanently", "value": "301" },
+            { "name": "302 Found", "value": "302" },
+            { "name": "307 Temporary Redirect", "value": "307" },
+            { "name": "308 Permanent Redirect", "value": "308" }
+        ],
+        "answer": "301"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Found'?",
+        "choices": [
+            { "name": "301 Moved Permanently", "value": "301" },
+            { "name": "302 Found", "value": "302" },
+            { "name": "307 Temporary Redirect", "value": "307" },
+            { "name": "308 Permanent Redirect", "value": "308" }
+        ],
+        "answer": "302"
+    },
+    {
+        "question": "Vilken statuskod betyder att servern säger 'Jag är tom här'?",
+        "choices": [
+            { "name": "204 No Content", "value": "204" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "200 OK", "value": "200" }
+        ],
+        "answer": "204"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Created'?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "201 Created", "value": "201" },
+            { "name": "202 Accepted", "value": "202" },
+            { "name": "204 No Content", "value": "204" }
+        ],
+        "answer": "201"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Accepted'?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "201 Created", "value": "201" },
+            { "name": "202 Accepted", "value": "202" },
+            { "name": "204 No Content", "value": "204" }
+        ],
+        "answer": "202"
+    },
+    {
+        "question": "Vilken statuskod skulle en server ge om den säger 'Jag är på semester'?",
+        "choices": [
+            { "name": "503 Service Unavailable", "value": "503" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "418 I'm a Teapot", "value": "418" }
+        ],
+        "answer": "503"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Not Modified'?",
+        "choices": [
+            { "name": "200 OK", "value": "200" },
+            { "name": "204 No Content", "value": "204" },
+            { "name": "304 Not Modified", "value": "304" },
+            { "name": "400 Bad Request", "value": "400" }
+        ],
+        "answer": "304"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Conflict'?",
+        "choices": [
+            { "name": "409 Conflict", "value": "409" },
+            { "name": "400 Bad Request", "value": "400" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "404 Not Found", "value": "404" }
+        ],
+        "answer": "409"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Gateway Timeout'?",
+        "choices": [
+            { "name": "500 Internal Server Error", "value": "500" },
+            { "name": "502 Bad Gateway", "value": "502" },
+            { "name": "503 Service Unavailable", "value": "503" },
+            { "name": "504 Gateway Timeout", "value": "504" }
+        ],
+        "answer": "504"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Payment Required'?",
+        "choices": [
+            { "name": "402 Payment Required", "value": "402" },
+            { "name": "403 Forbidden", "value": "403" },
+            { "name": "404 Not Found", "value": "404" },
+            { "name": "405 Method Not Allowed", "value": "405" }
+        ],
+        "answer": "402"
+    },
+    {
+        "question": "Vilken statuskod betyder 'Method Not Allowed'?",
+        "choices": [
+            { "name": "400 Bad Request", "value": "400" },
+            { "name": "405 Method Not Allowed", "value": "405" },
+            { "name": "406 Not Acceptable", "value": "406" },
+            { "name": "407 Proxy Authentication Required", "value": "407" }
+        ],
+        "answer": "405"
+    }
+]
