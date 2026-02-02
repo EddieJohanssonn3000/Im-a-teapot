@@ -8,7 +8,7 @@ import { select } from '@inquirer/prompts';
 
 export function showTitle() {
     console.log(
-        chalk.cyan(
+        chalk.yellowBright(
             figlet.textSync("I'm a Teapot")
         )
     );
@@ -18,9 +18,9 @@ export async function showMenu() {
     const choice = await select({
         message: "Choose an option: ",
         choices: [
-            { name: "php", value: "php" },
-            { name: "node", value: "node" },
-            { name: "exit", value: "exit" }
+            { name: "PHP", value: "php" },
+            { name: "NODE", value: "node" },
+            { name: "EXIT", value: "exit" }
         ]
     });
 
