@@ -18,16 +18,23 @@ export async function startGame() {
       
     const questions = [];
 
-    // Slumpa 5 unika frågor från status-arrayen
+    // SHUFFLE 5 QUESTIONS FROM QESTIONS ARRAY
     const shuffled = [...status].sort(() => Math.random() - 0.5);
     const selectedQuestions = shuffled.slice(0, 5);
 
+
+    // KEEP SCORE
     let score = 0;
 
     for (let i = 0; i < selectedQuestions.length; i++) {
         const correct = await askQuestion(selectedQuestions[i]);
+        
         if (correct) {
+            console.log('Correct!')
             score++;
+        } 
+        else {
+            console.log(`Wrong, the correct answer is ${status[i].answer}`)
         }
     }
 
