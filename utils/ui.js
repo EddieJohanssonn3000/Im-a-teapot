@@ -18,8 +18,8 @@ export async function showMenu() {
     const choice = await select({
         message: "Choose an option: ",
         choices: [
-            { name: "PHP", value: "php" },
-            { name: "NODE", value: "node" },
+            { name: "START", value: "start" },
+            // { name: "NODE", value: "node" },
             { name: "EXIT", value: "exit" }
         ]
     });

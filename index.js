@@ -10,13 +10,21 @@ import figlet from 'figlet'; // ASCII-ART IN TERMINAL
 import CliTable3 from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 
 import { showMenu, showTitle } from './utils/ui.js';
+import { startGame } from './game/game.js';
+import { start } from 'repl';
 
 async function main() {
 
     showTitle();
     const choice = await showMenu();
     console.log(`You chose: ${choice}`)
+
+    if (choice === "start") {
+        await startGame();
+    }
+
     
 }
 
 main();
+
