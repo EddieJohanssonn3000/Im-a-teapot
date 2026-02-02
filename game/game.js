@@ -28,19 +28,19 @@ export async function startGame() {
 
     for (let i = 0; i < selectedQuestions.length; i++) {
         const correct = await askQuestion(selectedQuestions[i]);
-        
+
         if (correct) {
             console.log('Correct!')
             score++;
         } 
         else {
-            console.log(`Wrong, the correct answer is ${status[i].answer}`)
+            console.log(`Wrong, the correct answer is ${selectedQuestions[i].answer}`)
         }
     }
-
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
+    
+    // TYPE YOUR NAME AND GET ON THE LEADER BOARD
 }
-
 
 
 
