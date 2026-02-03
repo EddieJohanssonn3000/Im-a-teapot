@@ -39,9 +39,22 @@ export async function startGame() {
     }
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
     
-    // TYPE YOUR NAME AND GET ON THE LEADER BOARD
-}
+    }
 
+    export async function getName() {
+        
+        // TYPE YOUR NAME AND GET ON THE LEADER BOARD
+        const { name } = await inquirer.prompt([
+            {
+                type: "input",
+                name: "name",
+                message: "Type your name:"
+            }
+        ]);
+        console.log(`Hello ${name}`);
+        return name;
+        
+    }
 
 
 export default status
