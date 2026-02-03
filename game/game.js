@@ -2,6 +2,12 @@ import fs from "fs";
 import inquirer from "inquirer";
 import status from "../questions/status.json" with { type: "json" };
 
+// KEEP SCORE
+let score = 0;
+let name = "";
+let highscoreList = []
+
+
 async function askQuestion(questionObj) {
     const { answer } = await inquirer.prompt([
         {
@@ -23,9 +29,6 @@ export async function startGame() {
     const selectedQuestions = shuffled.slice(0, 5);
 
 
-    // KEEP SCORE
-    let score = 0;
-
     for (let i = 0; i < selectedQuestions.length; i++) {
         const correct = await askQuestion(selectedQuestions[i]);
 
@@ -44,17 +47,27 @@ export async function startGame() {
     export async function getName() {
         
         // TYPE YOUR NAME AND GET ON THE LEADER BOARD
-        const { name } = await inquirer.prompt([
+        const response = await inquirer.prompt([
             {
                 type: "input",
                 name: "name",
                 message: "Type your name:"
             }
         ]);
-        console.log(`Hello ${name}`);
+        name = response.name;  // Uppdatera den globala variabeln
+        console.log(`Hello ${name}, you got ${score} points`);
         return name;
-        
     }
 
-
+    export function addToHighscore() 
+    {
+        if (score > 0) {
+            highscoreList.push({
+                name: name,
+                score: score
+            });
+        }
+        
+    }
+    
 export default status
