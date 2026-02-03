@@ -2,11 +2,10 @@
 // Anropa addToHighscore(name, score) efter att spelaren skrivit sitt namn
 
 
-
-
 import fs from "fs";
 import inquirer from "inquirer";
 import status from "../questions/status.json" with { type: "json" };
+import { addToHighscore } from "./highscore.js";
 
 // KEEP SCORE
 let score = 0;
@@ -60,20 +59,11 @@ export async function startGame() {
                 message: "Type your name:"
             }
         ]);
-        name = response.name;  // Uppdatera den globala variabeln
+        name = response.name;
         console.log(`Hello ${name}, you got ${score} points`);
         return name;
     }
 
-    export function addToHighscore() 
-    {
-        if (score > 0) {
-            highscoreList.push({
-                name: name,
-                score: score
-            });
-        }
-        
-    }
+    addToHighscore(name, score);
     
 export default status

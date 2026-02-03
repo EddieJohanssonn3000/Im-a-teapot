@@ -19,7 +19,6 @@ export async function showMenu() {
         message: "Choose an option: ",
         choices: [
             { name: "START", value: "start" },
-            // { name: "NODE", value: "node" },
             { name: "EXIT", value: "exit" }
         ]
     });
