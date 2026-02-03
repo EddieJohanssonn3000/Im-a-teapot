@@ -1,3 +1,9 @@
+// Importera addToHighscore från highscore.js
+// Anropa addToHighscore(name, score) efter att spelaren skrivit sitt namn
+
+
+
+
 import fs from "fs";
 import inquirer from "inquirer";
 import status from "../questions/status.json" with { type: "json" };

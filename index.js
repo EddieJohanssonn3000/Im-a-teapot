@@ -1,3 +1,7 @@
+// Importera showHighscore från highscore.js
+// Anropa showHighscore() när användaren väljer "scores" i menyn
+
+
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
