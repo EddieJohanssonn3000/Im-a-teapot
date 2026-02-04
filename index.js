@@ -24,13 +24,13 @@ async function main() {
     const choice = await showMenu();
     console.log(`You chose: ${choice}`)
 
-    if (choice === "start") {
+    if (choice === "s" || choice === "S" || choice === "start" || choice === "Start" || choice === "START") {
         await startGame();
+    } else if (choice === "h") {
+        console.log("Haven't finished that yet :) :)") 
     }
 
 
-    loadHighscore();
-    saveHighscore();
 
 
 

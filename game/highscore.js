@@ -1,15 +1,11 @@
-// Skapa en funktion loadHighscore() - läser från data/highscore.json och returnerar en array
-// Skapa en funktion saveHighscore() - skriver arrayen till JSON-filen
-// Skapa en funktion addToHighscore(name, score) - laddar listan, lägger till ny spelare, sorterar och sparar
-
 // Skapa en funktion showHighscore() - laddar listan och visar den i en tabell
 
-import Table from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
+import Table from 'cli-table3'; // CREATE TABLES IN TERMINAL TO SHOW SCORES
 import fs from 'fs'
 
 const highscoreFile = "./data/highscore.json";
 
-// READ DATA FROM HIGHSCORE.JSONa
+// READ DATA FROM HIGHSCORE.JSON FILE
 export function loadHighscore()
 {
     try {
@@ -20,18 +16,12 @@ export function loadHighscore()
     } catch (error) {
             console.log("Could not load highscore.")
         }
+
     return [];
 }
 
-export function saveHighscore(highscoreList)
-{
-    try {
-        fs.writeFileSync(highscoreFile, JSON.stringify(highscoreList, null, 2))
-    } catch (error) {
-        console.log("Could not save highscore")
-    }
-}
 
+// ADD TO HIGHSCORE.JSON, SORT AND SAVE TOP 10
 export function addToHighscore(name, score) 
 {
     const highscoreList = loadHighscore();  // LOAD EXISTING LIST
@@ -45,11 +35,23 @@ export function addToHighscore(name, score)
 
     highscoreList.sort((a, b) => b.score - a.score); // SORT FROM HIGHEST TO LOWEST
 
-    const topList = highscoreList.slice(0, 5)
+    const topList = highscoreList.slice(0, 10)
     saveHighscore(topList);
     
     return highscoreList;
 }
+
+
+// SAVE THE 10 BEST RESULTS
+export function saveHighscore(topList)
+{
+    try {
+        fs.writeFileSync(highscoreFile, JSON.stringify(topList, null, 2))
+    } catch (error) {
+        console.log("Could not save highscore")
+    }
+}
+
 
 export function showHighscore() {
     const table = new Table({

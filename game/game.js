@@ -1,7 +1,3 @@
-// Importera addToHighscore från highscore.js
-// Anropa addToHighscore(name, score) efter att spelaren skrivit sitt namn
-
-
 import fs from "fs";
 import inquirer from "inquirer";
 import status from "../questions/status.json" with { type: "json" };
@@ -13,6 +9,7 @@ let name = "";
 let highscoreList = []
 
 
+// FETCH QUESTIONS FROM CHOSEN QUESTION LIST
 async function askQuestion(questionObj) {
     const { answer } = await inquirer.prompt([
         {
@@ -25,15 +22,14 @@ async function askQuestion(questionObj) {
         return answer === questionObj.answer;
 }
 
+// MAIN GAME
 export async function startGame() {
-      
-    const questions = [];
 
     // SHUFFLE 5 QUESTIONS FROM QESTIONS ARRAY
     const shuffled = [...status].sort(() => Math.random() - 0.5);
     const selectedQuestions = shuffled.slice(0, 5);
 
-
+    // ASK QUESTIONS AND GIVE RESPONSE
     for (let i = 0; i < selectedQuestions.length; i++) {
         const correct = await askQuestion(selectedQuestions[i]);
 
@@ -45,26 +41,27 @@ export async function startGame() {
             console.log(`Wrong, the correct answer is ${selectedQuestions[i].answer}`)
         }
     }
+
+    // PRINT RESULT
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
     await getName();
-    
-    }
+}
 
-    export async function getName() {
+// TYPE NAME AFTER FINISHED GAME
+export async function getName() {
         
-        // TYPE YOUR NAME AND GET ON THE LEADER BOARD
-        const response = await inquirer.prompt([
-            {
-                type: "input",
-                name: "name",
-                message: "Type your name:"
-            }
-        ]);
-        name = response.name;
-        console.log(`Hello ${name}, you got ${score} points`);
-        addToHighscore(name, score);
-        return name;
-    }
+    // TYPE YOUR NAME AND GET ON THE LEADER BOARD
+    const response = await inquirer.prompt([
+        {
+            type: "input",
+            name: "name",
+            message: "Type your name:"
+        }
+    ]);
+    name = response.name;
+    console.log(`Hello ${name}, you got ${score} points`);
+    addToHighscore(name, score);
+    return name;
+}
 
-    
 export default status
