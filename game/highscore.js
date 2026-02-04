@@ -37,7 +37,7 @@ export function addToHighscore(name, score)
 
     const topList = highscoreList.slice(0, 10)
     saveHighscore(topList);
-    
+
     return highscoreList;
 }
 
@@ -53,10 +53,15 @@ export function saveHighscore(topList)
 }
 
 
-export function showHighscore() {
+// SHOW HIGHSCORES IN TABLE
+export function showHighscore(highscoreList) {
     const table = new Table({
         head: ['NAME', 'SCORE']
     })
+
+    table.push(
+        [highscoreList.name, highscoreList.score]
+    );
 
 }
 
@@ -69,9 +74,6 @@ export function showHighscore() {
 
 
 
-// table.push(
-//     ['NAME', 'SCORE']
-// );
 
 // console.log(table.toString());
 
