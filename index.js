@@ -28,7 +28,7 @@ async function main() {
         await startGame();
     }
 
-    getName();
+
     loadHighscore();
     saveHighscore();
 

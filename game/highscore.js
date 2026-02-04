@@ -7,7 +7,7 @@
 import Table from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 import fs from 'fs'
 
-const highscoreFile = "../data/highscore.json"
+const highscoreFile = "./data/highscore.json";
 
 // READ DATA FROM HIGHSCORE.JSONa
 export function loadHighscore()
