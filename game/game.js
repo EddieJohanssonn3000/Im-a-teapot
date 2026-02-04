@@ -46,6 +46,7 @@ export async function startGame() {
         }
     }
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
+    await getName();
     
     }
 
@@ -61,9 +62,9 @@ export async function startGame() {
         ]);
         name = response.name;
         console.log(`Hello ${name}, you got ${score} points`);
+        addToHighscore(name, score);
         return name;
     }
 
-    addToHighscore(name, score);
     
 export default status

@@ -7,9 +7,9 @@
 import Table from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 import fs from 'fs'
 
-const highscoreFile = "./../data/highscore.json"
+const highscoreFile = "../data/highscore.json"
 
-// READ DATA FROM HIGHSCORE.JSON
+// READ DATA FROM HIGHSCORE.JSONa
 export function loadHighscore()
 {
     try {
@@ -43,7 +43,7 @@ export function addToHighscore(name, score)
         });
     }
 
-    highscoreList.sort((a, b) => b.score - a.score);
+    highscoreList.sort((a, b) => b.score - a.score); // SORT FROM HIGHEST TO LOWEST
 
     const topList = highscoreList.slice(0, 5)
     saveHighscore(topList);
@@ -51,19 +51,27 @@ export function addToHighscore(name, score)
     return highscoreList;
 }
 
+export function showHighscore() {
+    const table = new Table({
+        head: ['NAME', 'SCORE']
+    })
+
+}
 
 
 
 
-const table = new Table({
-    head: ['NAME', 'SCORE']
-})
 
-table.push(
-    ['NAME', 'SCORE']
-);
 
-console.log(table.toString());
+
+
+
+
+// table.push(
+//     ['NAME', 'SCORE']
+// );
+
+// console.log(table.toString());
 
 
 

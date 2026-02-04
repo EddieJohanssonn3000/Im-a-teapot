@@ -15,7 +15,7 @@ import CliTable3 from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 
 import { showMenu, showTitle } from './utils/ui.js';
 import { getName, startGame } from './game/game.js';
-import { addToHighscore } from './game/highscore.js';
+import { addToHighscore, loadHighscore, saveHighscore } from './game/highscore.js';
 import { start } from 'repl';
 
 async function main() {
@@ -29,7 +29,9 @@ async function main() {
     }
 
     getName();
-    // addToHighscore();
+    loadHighscore();
+    saveHighscore();
+
 
 
 
