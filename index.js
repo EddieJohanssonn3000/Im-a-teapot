@@ -16,8 +16,7 @@ import { start } from 'repl';
 
 async function main() {
 
-    // showHighscore();
-
+    
     showTitle();
     const choice = await showMenu();
     console.log(`You chose: ${choice}`)
@@ -25,7 +24,14 @@ async function main() {
     if (choice === "s" || choice === "S" || choice === "start" || choice === "Start" || choice === "START") {
         await startGame();
     } else if (choice === "h") {
-        showHighscore(loadHighscore());
+        const backChoice = await showHighscore(loadHighscore());
+        
+        if (backChoice === "n") {
+            
+           await  startGame();
+        } else if (backChoice === "m") {
+           showMenu();
+        }
     } 
 }
 

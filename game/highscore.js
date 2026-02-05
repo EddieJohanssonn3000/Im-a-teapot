@@ -73,11 +73,7 @@ export async function showHighscore(highscoreList) {
 
     const choice = await goBack()
 
-    if (choice === "n") {
-        startGame();
-    } else if (choice === "m") {
-        showMenu();
-    }
+   return choice;
 }
 
 
