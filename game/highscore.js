@@ -36,9 +36,12 @@ export function addToHighscore(name, score)
     highscoreList.sort((a, b) => b.score - a.score); // SORT FROM HIGHEST TO LOWEST
 
     const topList = highscoreList.slice(0, 10)
-    saveHighscore(topList);
 
-    return highscoreList;
+    saveHighscore(topList);
+    
+    return showHighscore(topList); // SHOW TABLE
+
+    // return highscoreList;
 }
 
 
@@ -59,9 +62,11 @@ export function showHighscore(highscoreList) {
         head: ['NAME', 'SCORE']
     })
 
-    table.push(
-        [highscoreList.name, highscoreList.score]
-    );
+    highscoreList.forEach(element => {
+            table.push([element.name, element.score]);
+        })
+    
+    console.log(table.toString());
 
 }
 
@@ -75,7 +80,6 @@ export function showHighscore(highscoreList) {
 
 
 
-// console.log(table.toString());
 
 
 

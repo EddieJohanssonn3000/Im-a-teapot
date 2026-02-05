@@ -20,6 +20,8 @@ import { start } from 'repl';
 
 async function main() {
 
+    // showHighscore();
+
     showTitle();
     const choice = await showMenu();
     console.log(`You chose: ${choice}`)
