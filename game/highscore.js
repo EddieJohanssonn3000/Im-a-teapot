@@ -24,7 +24,7 @@ export function loadHighscore()
 // ADD TO HIGHSCORE.JSON, SORT AND SAVE TOP 10
 export function addToHighscore(name, score) 
 {
-    const highscoreList = loadHighscore();  // LOAD EXISTING LIST
+    let highscoreList = loadHighscore();  // LOAD EXISTING LIST
     
     if (score > 0) {
         highscoreList.push({
@@ -35,21 +35,21 @@ export function addToHighscore(name, score)
 
     highscoreList.sort((a, b) => b.score - a.score); // SORT FROM HIGHEST TO LOWEST
 
-    const topList = highscoreList.slice(0, 10)
+    highscoreList = highscoreList.slice(0, 10)
 
-    saveHighscore(topList);
+    saveHighscore(highscoreList);
     
-    return showHighscore(topList); // SHOW TABLE
+    return showHighscore(highscoreList); // SHOW TABLE
 
     // return highscoreList;
 }
 
 
 // SAVE THE 10 BEST RESULTS
-export function saveHighscore(topList)
+export function saveHighscore(highscoreList)
 {
     try {
-        fs.writeFileSync(highscoreFile, JSON.stringify(topList, null, 2))
+        fs.writeFileSync(highscoreFile, JSON.stringify(highscoreList, null, 2))
     } catch (error) {
         console.log("Could not save highscore")
     }
@@ -59,11 +59,13 @@ export function saveHighscore(topList)
 // SHOW HIGHSCORES IN TABLE
 export function showHighscore(highscoreList) {
     const table = new Table({
-        head: ['NAME', 'SCORE']
+        head: ['RANK', 'NAME', 'SCORE']
     })
 
+    let rank = 1;
+
     highscoreList.forEach(element => {
-            table.push([element.name, element.score]);
+            table.push([rank++, element.name, element.score]);
         })
     
     console.log(table.toString());

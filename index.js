@@ -1,7 +1,3 @@
-// Importera showHighscore från highscore.js
-// Anropa showHighscore() när användaren väljer "scores" i menyn
-
-
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
@@ -29,7 +25,8 @@ async function main() {
     if (choice === "s" || choice === "S" || choice === "start" || choice === "Start" || choice === "START") {
         await startGame();
     } else if (choice === "h") {
-        console.log("Haven't finished that yet :) :)") 
+        console.log("Haven't finished that yet :) :)")
+        showHighscore(loadHighscore());
     }
 }
 
