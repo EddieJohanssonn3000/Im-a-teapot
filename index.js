@@ -16,23 +16,28 @@ import { start } from 'repl';
 
 async function main() {
 
-    
-    showTitle();
-    const choice = await showMenu();
-    console.log(`You chose: ${choice}`)
+    while(true) {
 
-    if (choice === "s" || choice === "S" || choice === "start" || choice === "Start" || choice === "START") {
-        await startGame();
-    } else if (choice === "h") {
-        const backChoice = await showHighscore(loadHighscore());
+        showTitle();
+        const choice = await showMenu();
+        console.log(`You chose: ${choice}`)
         
-        if (backChoice === "n") {
+        if (choice.trim().toLowerCase() === "s") {
+            await startGame();
+        } else if (choice.trim().toLowerCase() === "h") {
+            const backChoice = await showHighscore(loadHighscore());
             
-           await  startGame();
-        } else if (backChoice === "m") {
-           showMenu();
-        }
-    } 
+            if (backChoice.trim().toLowerCase() === "n") {
+                console.log(`You chose: ${backChoice}`)
+                await startGame();
+            }
+            
+            else if (backChoice.trim().toLowerCase() === "m") {
+                console.log(`You chose: ${backChoice}`)
+                await showMenu();
+            }
+        } 
+    }
 }
 
 main();

@@ -29,10 +29,10 @@ export async function showMenu() {
 
 export async function goBack() {
     const newChoice = await select({
-        message: "Start new game or go back to meny.",
+        message: "Start new game or go back to menu.",
         choices: [
             { name: "NEW GAME (N)", value: "n" },
-            { name: "BACK TO MENY (M)", value: "m" }
+            { name: "BACK TO MENY (B)", value: "b" }
         ]
     });
 
