@@ -1,7 +1,8 @@
-// Skapa en funktion showHighscore() - laddar listan och visar den i en tabell
-
 import Table from 'cli-table3'; // CREATE TABLES IN TERMINAL TO SHOW SCORES
 import fs from 'fs'
+import inquirer from 'inquirer';
+import { goBack, showMenu } from '../utils/ui.js';
+import { startGame } from './game.js';
 
 const highscoreFile = "./data/highscore.json";
 
@@ -57,7 +58,7 @@ export function saveHighscore(highscoreList)
 
 
 // SHOW HIGHSCORES IN TABLE
-export function showHighscore(highscoreList) {
+export async function showHighscore(highscoreList) {
     const table = new Table({
         head: ['RANK', 'NAME', 'SCORE']
     })
@@ -70,6 +71,13 @@ export function showHighscore(highscoreList) {
     
     console.log(table.toString());
 
+    const choice = await goBack()
+
+    if (choice === "n") {
+        startGame();
+    } else if (choice === "m") {
+        showMenu();
+    }
 }
 
 

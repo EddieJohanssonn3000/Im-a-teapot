@@ -26,3 +26,15 @@ export async function showMenu() {
 
     return choice;
 }
+
+export async function goBack() {
+    const newChoice = await select({
+        message: "Start new game or go back to meny.",
+        choices: [
+            { name: "NEW GAME (N)", value: "n" },
+            { name: "BACK TO MENY (M)", value: "m" }
+        ]
+    });
+
+    return newChoice;
+}

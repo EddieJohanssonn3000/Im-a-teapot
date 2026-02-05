@@ -25,9 +25,8 @@ async function main() {
     if (choice === "s" || choice === "S" || choice === "start" || choice === "Start" || choice === "START") {
         await startGame();
     } else if (choice === "h") {
-        console.log("Haven't finished that yet :) :)")
         showHighscore(loadHighscore());
-    }
+    } 
 }
 
 main();
