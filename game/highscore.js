@@ -42,7 +42,6 @@ export function addToHighscore(name, score)
     
     return showHighscore(highscoreList); // SHOW TABLE
 
-    // return highscoreList;
 }
 
 
@@ -55,6 +54,7 @@ export function saveHighscore(highscoreList)
         console.log("Could not save highscore")
     }
 }
+
 
 
 // SHOW HIGHSCORES IN TABLE
@@ -70,10 +70,6 @@ export async function showHighscore(highscoreList) {
         })
     
     console.log(table.toString());
-
-    const choice = await goBack()
-
-   return choice;
 }
 
 

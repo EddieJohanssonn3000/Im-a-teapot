@@ -45,6 +45,7 @@ export async function startGame() {
     // PRINT RESULT
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
     await getName();
+
 }
 
 // TYPE NAME AFTER FINISHED GAME

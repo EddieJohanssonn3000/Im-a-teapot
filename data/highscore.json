@@ -1,6 +1,34 @@
 [
   {
+    "name": "1",
+    "score": 5
+  },
+  {
+    "name": "Eddie",
+    "score": 5
+  },
+  {
     "name": "11",
+    "score": 4
+  },
+  {
+    "name": "2",
+    "score": 4
+  },
+  {
+    "name": "1",
+    "score": 4
+  },
+  {
+    "name": "1",
+    "score": 4
+  },
+  {
+    "name": "1231",
+    "score": 4
+  },
+  {
+    "name": "3",
     "score": 4
   },
   {
@@ -9,34 +37,6 @@
   },
   {
     "name": "Maria",
-    "score": 3
-  },
-  {
-    "name": "Test 2749535",
-    "score": 3
-  },
-  {
-    "name": "Emilie",
-    "score": 3
-  },
-  {
-    "name": "Eddie",
-    "score": 3
-  },
-  {
-    "name": "eddie",
-    "score": 3
-  },
-  {
-    "name": "1",
-    "score": 3
-  },
-  {
-    "name": "Eddie",
-    "score": 3
-  },
-  {
-    "name": "Eddie",
     "score": 3
   }
 ]

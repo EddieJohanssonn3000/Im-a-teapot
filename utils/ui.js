@@ -3,8 +3,7 @@ import figlet from 'figlet';
 import chalk from 'chalk';
 
 // MENU
-import { select } from '@inquirer/prompts';
-
+import { select, confirm } from '@inquirer/prompts';
 
 export function showTitle() {
     console.log(
@@ -28,12 +27,8 @@ export async function showMenu() {
 }
 
 export async function goBack() {
-    const newChoice = await select({
-        message: "Start new game or go back to menu.",
-        choices: [
-            { name: "NEW GAME (N)", value: "n" },
-            { name: "BACK TO MENY (B)", value: "b" }
-        ]
+    const newChoice = await confirm({
+        message: 'Go back to menu?'
     });
 
     return newChoice;
