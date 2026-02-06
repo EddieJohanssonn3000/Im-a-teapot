@@ -60,7 +60,7 @@ export async function getName() {
     ]);
     name = response.name;
     console.log(`Hello ${name}, you got ${score} points`);
-    addToHighscore(name, score);
+    await addToHighscore(name, score);
     return name;
 }
 

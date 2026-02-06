@@ -20,7 +20,7 @@ export async function showMenu() {
         choices: [
             { name: "START (S)", value: "s" },
             { name: "HIGHSCORE (H)", value: "h" },
-            { name: "EXIT (X)", value: "x" }
+            { name: "EXIT (E)", value: "e" }
         ]
     });
 

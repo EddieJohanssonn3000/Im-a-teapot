@@ -22,11 +22,13 @@ async function main() {
         const choice = await showMenu();
         console.log(`You chose: ${choice}`)
         
+        // MAIN MENU COINCES
         if (choice.trim().toLowerCase() === "s") {
             await startGame();
         } else if (choice.trim().toLowerCase() === "h") {
             const backChoice = await showHighscore(loadHighscore());
             
+            // HIGHSCORE VIEW MENU CHOICES
             if (backChoice.trim().toLowerCase() === "n") {
                 console.log(`You chose: ${backChoice}`)
                 await startGame();
@@ -36,9 +38,13 @@ async function main() {
                 console.log(`You chose: ${backChoice}`)
                 await showMenu();
             }
-        } 
+
+        } else if (choice.trim().toLowerCase() === "e") {
+            console.log("Goodbye.")
+            break // WHILE LOOP
+        }
     }
 }
 
-main();
+await main();
 
