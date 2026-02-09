@@ -5,10 +5,11 @@ import chalk from 'chalk';
 // MENU
 import { select, confirm } from '@inquirer/prompts';
 
-export function showTitle() {
+
+export function displayFiglet(message) {
     console.log(
-        chalk.yellowBright(
-            figlet.textSync("I'm a Teapot")
+        chalk.blue(
+            figlet.textSync(message)
         )
     );
 }
@@ -17,9 +18,9 @@ export async function showMenu() {
     const choice = await select({
         message: "Choose an option: ",
         choices: [
-            { name: "START (S)", value: "s" },
-            { name: "HIGHSCORE (H)", value: "h" },
-            { name: "EXIT (E)", value: "e" }
+            { name: "START", value: "s" },
+            { name: "HIGHSCORE", value: "h" },
+            { name: "EXIT", value: "e" }
         ]
     });
 

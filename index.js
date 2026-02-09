@@ -9,7 +9,7 @@ import ora from 'ora'; // LOADING ICON
 import figlet from 'figlet'; // ASCII-ART IN TERMINAL
 import CliTable3 from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 
-import { goBack, showMenu, showTitle } from './utils/ui.js';
+import { displayFiglet, goBack, showMenu } from './utils/ui.js';
 import { getName, startGame } from './game/game.js';
 import { addToHighscore, loadHighscore, saveHighscore, showHighscore } from './game/highscore.js';
 import { start } from 'repl';
@@ -18,30 +18,33 @@ async function main() {
 
     while(true) {
 
-        showTitle();
+        displayFiglet("I'm a teapot");
         const choice = await showMenu();
         
         // MAIN MENU COINCES
-        if (choice.trim().toLowerCase() === "s") {
+        if (choice !== "s" && choice !== "h" && choice !== "e") {
+            console.log("Invalid choice, try again.");
+
+        } else if (choice === "s") {
             await startGame();
             const backChoice = await goBack();
 
             if(backChoice == false) {
-                console.log("Thank you for playing");
+                console.log(displayFiglet("Thanks for playing"));
                 break;
             }
 
-        } else if (choice.trim().toLowerCase() === "h") {
+        } else if (choice === "h") {
             await showHighscore(loadHighscore());
             const backChoice = await goBack();
             
             if(backChoice == false) {
-                console.log("Thank you for playing");
+                console.log(displayFiglet("Thanks for playing"));
                 break;
             }
             
-        } else if (choice.trim().toLowerCase() === "e") {
-            console.log("Goodbye.")
+        } else if (choice === "e") {
+            console.log(displayFiglet("Goodbye"));
             break // WHILE LOOP
         }
     }
