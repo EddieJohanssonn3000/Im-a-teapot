@@ -29,6 +29,9 @@ async function askQuestion(questionObj) {
 // MAIN GAME
 export async function startGame(subject) {
 
+    // RESET SCORE FOR NEW GAME
+    score = 0;
+
     // SHUFFLE 5 QUESTIONS FROM QESTIONS ARRAY
     const questions = loadQuestions(subject);
     const shuffled = [...questions].sort(() => Math.random() - 0.5);
@@ -65,7 +68,6 @@ export async function getName() {
         }
     ]);
     name = response.name;
-    console.log(`Hello ${name}, you got ${score} points`);
     await addToHighscore(name, score);
     return name;
 }

@@ -6,6 +6,7 @@ async function main() {
 
     while(true) {
 
+        console.clear();
         displayFiglet("I'm a teapot");
         const choice = await showMenu();
         

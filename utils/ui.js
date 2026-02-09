@@ -1,13 +1,13 @@
 // TITLE
-import figlet from 'figlet';
-import chalk from 'chalk';
+import figlet from 'figlet'; // FONT
+import chalk from 'chalk'; // COLOR
 
 // MENU
 import { select, confirm } from '@inquirer/prompts';
 
 export function displayFiglet(message) {
     console.log(
-        chalk.blue(
+        chalk.redBright(
             figlet.textSync(message)
         )
     );

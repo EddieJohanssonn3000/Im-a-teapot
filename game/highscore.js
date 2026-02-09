@@ -1,8 +1,9 @@
 import Table from 'cli-table3'; // CREATE TABLES IN TERMINAL TO SHOW SCORES
 import fs from 'fs'
 import inquirer from 'inquirer';
-import { goBack, showMenu } from '../utils/ui.js';
+import { displayFiglet, goBack, showMenu } from '../utils/ui.js';
 import { startGame } from './game.js';
+import chalk from 'chalk';
 
 const highscoreFile = "./data/highscore.json";
 
@@ -26,6 +27,11 @@ export function loadHighscore()
 export function addToHighscore(name, score) 
 {
     let highscoreList = loadHighscore();  // LOAD EXISTING LIST
+
+    // CHECK WITH LAST ITEM IN LIST, OR SET 0
+    const lowestScore = highscoreList[highscoreList.length - 1]?.score || 0;
+    // IF LIST IS LESS THAN 10, OR SCORE IS HIGHER THAN LAST ITEM ON LIST
+    const willMakeTop10 = highscoreList.length < 10 || score > lowestScore;
     
     if (score > 0) {
         highscoreList.push({
@@ -38,8 +44,14 @@ export function addToHighscore(name, score)
 
     highscoreList = highscoreList.slice(0, 10)
 
+    // CHECK IF RESULT MADE THE HIGHSCORE LIST
+    const madeTop10 = highscoreList.some(result => result.name === name && result.score === score);
+
+    if (willMakeTop10 && madeTop10) {
+        console.log(chalk.yellowBright(('\nCongratulations! You made top 10 🥳'.toUpperCase())));
+    }
+
     saveHighscore(highscoreList);
-    
     return showHighscore(highscoreList); // SHOW TABLE
 
 }
@@ -70,6 +82,8 @@ export async function showHighscore(highscoreList) {
         })
     
     console.log(table.toString());
+
+
 }
 
 

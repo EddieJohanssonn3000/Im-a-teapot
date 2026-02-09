@@ -25,8 +25,12 @@
   "dependencies": {
     "@inquirer/prompts": "^8.2.0",
     "chalk": "^5.6.2",
+    "chalk-animation": "^2.0.3",
+    "chalk-rainbow": "^1.0.0",
     "cli-table3": "^0.6.5",
     "figlet": "^1.10.0",
+    "fireworks": "^2.2.7",
+    "fireworks-js": "^2.10.8",
     "inquire": "^0.4.8",
     "inquirer": "^13.2.2",
     "node-fetch": "^3.3.2",
