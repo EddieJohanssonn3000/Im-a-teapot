@@ -1,0 +1,102 @@
+[
+    {
+        "question": "What does PHP stand for?",
+        "choices": ["Personal Home Page", "PHP: Hypertext Preprocessor", "Private Host Program", "Public HTML Parser"],
+        "answer": "PHP: Hypertext Preprocessor"
+    },
+    {
+        "question": "Which symbol starts a PHP variable?",
+        "choices": ["$", "@", "#", "&"],
+        "answer": "$"
+    },
+    {
+        "question": "Which function outputs text in PHP?",
+        "choices": ["echo", "print", "console.log", "write"],
+        "answer": "echo"
+    },
+    {
+        "question": "What is the correct way to end a PHP statement?",
+        "choices": [";", ".", ":", ","],
+        "answer": ";"
+    },
+    {
+        "question": "Which superglobal is used to collect form data?",
+        "choices": ["$_GET", "$_FORM", "$_DATA", "$_INPUT"],
+        "answer": "$_GET"
+    },
+    {
+        "question": "How do you create an array in PHP?",
+        "choices": ["array()", "[]", "new Array()", "Both array() and []"],
+        "answer": "Both array() and []"
+    },
+    {
+        "question": "Which function returns the length of a string?",
+        "choices": ["strlen()", "length()", "size()", "count()"],
+        "answer": "strlen()"
+    },
+    {
+        "question": "How do you start a PHP block?",
+        "choices": ["<?php", "<php>", "<?", "<script php>"],
+        "answer": "<?php"
+    },
+    {
+        "question": "Which operator is used for concatenation in PHP?",
+        "choices": [".", "+", "&", ","],
+        "answer": "."
+    },
+    {
+        "question": "What does === compare in PHP?",
+        "choices": ["Value and type", "Value only", "Type only", "Reference"],
+        "answer": "Value and type"
+    },
+    {
+        "question": "Which function is used to include a file in PHP?",
+        "choices": ["include()", "import()", "require()", "Both include() and require()"],
+        "answer": "Both include() and require()"
+    },
+    {
+        "question": "How do you define a constant in PHP?",
+        "choices": ["define()", "const", "constant()", "Both define() and const"],
+        "answer": "Both define() and const"
+    },
+    {
+        "question": "Which loop is guaranteed to run at least once?",
+        "choices": ["do-while", "while", "for", "foreach"],
+        "answer": "do-while"
+    },
+    {
+        "question": "What is the default file extension for PHP files?",
+        "choices": [".php", ".html", ".ph", ".phtml"],
+        "answer": ".php"
+    },
+    {
+        "question": "Which function counts elements in an array?",
+        "choices": ["count()", "length()", "size()", "sizeof()"],
+        "answer": "count()"
+    },
+    {
+        "question": "How do you create a comment in PHP?",
+        "choices": ["// comment", "# comment", "/* comment */", "All of these"],
+        "answer": "All of these"
+    },
+    {
+        "question": "Which superglobal contains session data?",
+        "choices": ["$_SESSION", "$_COOKIE", "$_SERVER", "$_GLOBALS"],
+        "answer": "$_SESSION"
+    },
+    {
+        "question": "What does PDO stand for?",
+        "choices": ["PHP Data Objects", "PHP Database Operations", "Personal Data Object", "PHP Data Output"],
+        "answer": "PHP Data Objects"
+    },
+    {
+        "question": "Which function converts a string to lowercase?",
+        "choices": ["strtolower()", "lowercase()", "tolower()", "lower()"],
+        "answer": "strtolower()"
+    },
+    {
+        "question": "What is the correct way to create a function in PHP?",
+        "choices": ["function myFunc()", "def myFunc()", "create myFunc()", "func myFunc()"],
+        "answer": "function myFunc()"
+    }
+]

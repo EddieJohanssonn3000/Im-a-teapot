@@ -1,0 +1,102 @@
+[
+    {
+        "question": "What is Node.js built on?",
+        "choices": ["V8 Engine", "SpiderMonkey", "Chakra", "JavaScriptCore"],
+        "answer": "V8 Engine"
+    },
+    {
+        "question": "Which command initializes a Node.js project?",
+        "choices": ["npm init", "node start", "npm create", "node init"],
+        "answer": "npm init"
+    },
+    {
+        "question": "What is the default package manager for Node.js?",
+        "choices": ["npm", "yarn", "pnpm", "bower"],
+        "answer": "npm"
+    },
+    {
+        "question": "Which file contains project dependencies?",
+        "choices": ["package.json", "node.json", "config.json", "dependencies.json"],
+        "answer": "package.json"
+    },
+    {
+        "question": "How do you import a module in Node.js (CommonJS)?",
+        "choices": ["require()", "import", "include()", "load()"],
+        "answer": "require()"
+    },
+    {
+        "question": "Which module is used to work with file systems?",
+        "choices": ["fs", "file", "path", "io"],
+        "answer": "fs"
+    },
+    {
+        "question": "What does npm stand for?",
+        "choices": ["Node Package Manager", "New Package Manager", "Node Program Manager", "Network Package Manager"],
+        "answer": "Node Package Manager"
+    },
+    {
+        "question": "Which method reads a file synchronously?",
+        "choices": ["fs.readFileSync()", "fs.readFile()", "fs.read()", "fs.loadFile()"],
+        "answer": "fs.readFileSync()"
+    },
+    {
+        "question": "What is the global object in Node.js?",
+        "choices": ["global", "window", "this", "root"],
+        "answer": "global"
+    },
+    {
+        "question": "Which module handles URL routing in Express?",
+        "choices": ["express.Router()", "express.Route()", "express.URL()", "express.Path()"],
+        "answer": "express.Router()"
+    },
+    {
+        "question": "How do you export a function in Node.js (CommonJS)?",
+        "choices": ["module.exports", "exports", "export", "Both module.exports and exports"],
+        "answer": "Both module.exports and exports"
+    },
+    {
+        "question": "Which command installs a package globally?",
+        "choices": ["npm install -g", "npm install --global", "npm global install", "Both -g and --global"],
+        "answer": "Both -g and --global"
+    },
+    {
+        "question": "What is Express.js?",
+        "choices": ["Web framework", "Database", "Template engine", "Testing library"],
+        "answer": "Web framework"
+    },
+    {
+        "question": "Which method creates an HTTP server?",
+        "choices": ["http.createServer()", "http.server()", "http.newServer()", "http.listen()"],
+        "answer": "http.createServer()"
+    },
+    {
+        "question": "What does 'async/await' help with?",
+        "choices": ["Asynchronous code", "Synchronous code", "Error handling", "Memory management"],
+        "answer": "Asynchronous code"
+    },
+    {
+        "question": "Which module handles file paths?",
+        "choices": ["path", "fs", "url", "os"],
+        "answer": "path"
+    },
+    {
+        "question": "What is middleware in Express?",
+        "choices": ["Functions that process requests", "Database connections", "Template files", "Static files"],
+        "answer": "Functions that process requests"
+    },
+    {
+        "question": "Which command runs a script defined in package.json?",
+        "choices": ["npm run", "npm start", "npm execute", "npm script"],
+        "answer": "npm run"
+    },
+    {
+        "question": "What is the purpose of .env files?",
+        "choices": ["Store environment variables", "Store dependencies", "Store scripts", "Store configurations"],
+        "answer": "Store environment variables"
+    },
+    {
+        "question": "Which method sends a JSON response in Express?",
+        "choices": ["res.json()", "res.send()", "res.write()", "res.output()"],
+        "answer": "res.json()"
+    }
+]

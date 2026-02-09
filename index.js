@@ -9,7 +9,7 @@ import ora from 'ora'; // LOADING ICON
 import figlet from 'figlet'; // ASCII-ART IN TERMINAL
 import CliTable3 from 'cli-table3'; // TABLES IN TERMINAL FOR SCORES
 
-import { displayFiglet, goBack, showMenu } from './utils/ui.js';
+import { chooseSubject, displayFiglet, goBack, showMenu } from './utils/ui.js';
 import { getName, startGame } from './game/game.js';
 import { addToHighscore, loadHighscore, saveHighscore, showHighscore } from './game/highscore.js';
 import { start } from 'repl';
@@ -26,7 +26,9 @@ async function main() {
             console.log("Invalid choice, try again.");
 
         } else if (choice === "s") {
-            await startGame();
+            const subject = await chooseSubject();
+            
+            await startGame(subject);
             const backChoice = await goBack();
 
             if(backChoice == false) {

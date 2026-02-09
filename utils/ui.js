@@ -34,3 +34,16 @@ export async function goBack() {
 
     return newChoice;
 }
+
+export async function chooseSubject() {
+    const subject = await select({
+        message: "Choose an option: ",
+        choices: [
+            { name: "- HTTP Status Codes", value: "status" },
+            { name: "- PHP", value: "php" },
+            { name: "- Node", value: "node" }
+        ]
+    });
+
+    return subject;
+}

@@ -6,7 +6,13 @@ import { addToHighscore } from "./highscore.js";
 // KEEP SCORE
 let score = 0;
 let name = "";
-let highscoreList = []
+// let highscoreList = []
+
+function loadQuestions(subject) {
+    const filePath = `./questions/${subject}.json`;
+    const data = fs.readFileSync(filePath, 'utf-8');
+    return JSON.parse(data);
+}
 
 
 // FETCH QUESTIONS FROM CHOSEN QUESTION LIST
@@ -23,10 +29,11 @@ async function askQuestion(questionObj) {
 }
 
 // MAIN GAME
-export async function startGame() {
+export async function startGame(subject) {
 
     // SHUFFLE 5 QUESTIONS FROM QESTIONS ARRAY
-    const shuffled = [...status].sort(() => Math.random() - 0.5);
+    const questions = loadQuestions(subject);
+    const shuffled = [...questions].sort(() => Math.random() - 0.5);
     const selectedQuestions = shuffled.slice(0, 5);
 
     // ASK QUESTIONS AND GIVE RESPONSE
