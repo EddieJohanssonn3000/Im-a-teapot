@@ -6,14 +6,12 @@ import { addToHighscore } from "./highscore.js";
 // KEEP SCORE
 let score = 0;
 let name = "";
-// let highscoreList = []
 
 function loadQuestions(subject) {
     const filePath = `./questions/${subject}.json`;
     const data = fs.readFileSync(filePath, 'utf-8');
     return JSON.parse(data);
 }
-
 
 // FETCH QUESTIONS FROM CHOSEN QUESTION LIST
 async function askQuestion(questionObj) {
