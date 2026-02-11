@@ -22,6 +22,11 @@
     "subject": "PHP"
   },
   {
+    "name": "Hans",
+    "score": 3,
+    "subject": "STATUS"
+  },
+  {
     "name": "Mike",
     "score": 2,
     "subject": "LARAVEL"
