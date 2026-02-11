@@ -1,14 +1,19 @@
 import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
 import inquirer from "inquirer";
 import status from "../questions/status.json" with { type: "json" };
 import { addToHighscore } from "./highscore.js";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 // KEEP SCORE
 let score = 0;
 let name = "";
 
 function loadQuestions(subject) {
-    const filePath = `./questions/${subject}.json`;
+    const filePath = path.join(__dirname, "..", "questions", `${subject}.json`);
     const data = fs.readFileSync(filePath, 'utf-8');
     return JSON.parse(data);
 }

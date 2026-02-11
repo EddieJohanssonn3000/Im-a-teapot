@@ -1,11 +1,16 @@
 import Table from 'cli-table3'; // CREATE TABLES IN TERMINAL TO SHOW SCORES
 import fs from 'fs'
+import path from 'path';
+import { fileURLToPath } from 'url';
 import inquirer from 'inquirer';
 import { displayFiglet, goBack, showMenu } from '../utils/ui.js';
 import { startGame } from './game.js';
 import chalk from 'chalk';
 
-const highscoreFile = "./data/highscore.json";
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const highscoreFile = path.join(__dirname, "..", "data", "highscore.json");
 
 // READ DATA FROM HIGHSCORE.JSON FILE
 export function loadHighscore()

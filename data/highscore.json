@@ -1,6 +1,6 @@
 [
   {
-    "name": "Maria",
+    "name": "Eddie",
     "score": 5
   },
   {
@@ -10,5 +10,13 @@
   {
     "name": "Rune",
     "score": 4
+  },
+  {
+    "name": "Mike",
+    "score": 2
+  },
+  {
+    "name": "John",
+    "score": 1
   }
 ]

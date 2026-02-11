@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import { chooseSubject, displayFiglet, goBack, showMenu } from './utils/ui.js'; 
 import { startGame } from './game/game.js';
 import { loadHighscore, saveHighscore, showHighscore } from './game/highscore.js';
