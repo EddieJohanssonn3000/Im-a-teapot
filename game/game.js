@@ -57,12 +57,12 @@ export async function startGame(subject) {
 
     // PRINT RESULT
     console.log(`You scored ${score} out of ${selectedQuestions.length}!`);
-    await getName();
+    await getName(subject);
 
 }
 
 // TYPE NAME AFTER FINISHED GAME
-export async function getName() {
+export async function getName(subject) {
         
     // TYPE YOUR NAME AND GET ON THE LEADER BOARD
     const response = await inquirer.prompt([
@@ -73,7 +73,7 @@ export async function getName() {
         }
     ]);
     name = response.name;
-    await addToHighscore(name, score);
+    await addToHighscore(name, score, subject);
     return name;
 }
 

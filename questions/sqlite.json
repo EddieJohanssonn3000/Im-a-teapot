@@ -1,0 +1,102 @@
+[
+    {
+        "question": "What type of database is SQLite?",
+        "choices": ["Relational database", "NoSQL database", "Graph database", "Document database"],
+        "answer": "Relational database"
+    },
+    {
+        "question": "Which command is used to create a table?",
+        "choices": ["CREATE TABLE", "MAKE TABLE", "NEW TABLE", "ADD TABLE"],
+        "answer": "CREATE TABLE"
+    },
+    {
+        "question": "Which command retrieves data from a table?",
+        "choices": ["GET", "FETCH", "SELECT", "READ"],
+        "answer": "SELECT"
+    },
+    {
+        "question": "Which command inserts new data into a table?",
+        "choices": ["INSERT INTO", "ADD ROW", "CREATE ROW", "PUT"],
+        "answer": "INSERT INTO"
+    },
+    {
+        "question": "Which command updates existing records?",
+        "choices": ["CHANGE", "MODIFY", "UPDATE", "SET ROW"],
+        "answer": "UPDATE"
+    },
+    {
+        "question": "Which command deletes records from a table?",
+        "choices": ["REMOVE", "DELETE", "DROP ROW", "CLEAR"],
+        "answer": "DELETE"
+    },
+    {
+        "question": "Which clause filters query results?",
+        "choices": ["FILTER", "WHERE", "IF", "LIMIT"],
+        "answer": "WHERE"
+    },
+    {
+        "question": "Which keyword sorts results?",
+        "choices": ["ORDER BY", "SORT BY", "GROUP BY", "ARRANGE"],
+        "answer": "ORDER BY"
+    },
+    {
+        "question": "Which clause groups rows with the same values?",
+        "choices": ["GROUP BY", "ORDER BY", "COLLECT", "MERGE"],
+        "answer": "GROUP BY"
+    },
+    {
+        "question": "Which function counts rows?",
+        "choices": ["COUNT()", "SUM()", "TOTAL()", "NUMBER()"],
+        "answer": "COUNT()"
+    },
+    {
+        "question": "Which keyword removes a table completely?",
+        "choices": ["DELETE TABLE", "REMOVE TABLE", "DROP TABLE", "CLEAR TABLE"],
+        "answer": "DROP TABLE"
+    },
+    {
+        "question": "Which command limits the number of results?",
+        "choices": ["LIMIT", "TOP", "MAX", "FIRST"],
+        "answer": "LIMIT"
+    },
+    {
+        "question": "Which operator matches text patterns?",
+        "choices": ["MATCH", "LIKE", "FIND", "SEARCH"],
+        "answer": "LIKE"
+    },
+    {
+        "question": "Which keyword ensures values are unique?",
+        "choices": ["PRIMARY", "UNIQUE", "INDEX", "DISTINCT"],
+        "answer": "UNIQUE"
+    },
+    {
+        "question": "Which keyword creates an index?",
+        "choices": ["MAKE INDEX", "CREATE INDEX", "ADD INDEX", "NEW INDEX"],
+        "answer": "CREATE INDEX"
+    },
+    {
+        "question": "Which keyword joins tables?",
+        "choices": ["CONNECT", "MERGE", "JOIN", "COMBINE"],
+        "answer": "JOIN"
+    },
+    {
+        "question": "Which constraint ensures a column cannot be NULL?",
+        "choices": ["NOT EMPTY", "REQUIRED", "NOT NULL", "NON NULL"],
+        "answer": "NOT NULL"
+    },
+    {
+        "question": "Which function calculates the average value?",
+        "choices": ["MEAN()", "AVERAGE()", "AVG()", "MIDDLE()"],
+        "answer": "AVG()"
+    },
+    {
+        "question": "Which keyword creates a new database in SQLite?",
+        "choices": ["CREATE DATABASE", "NEW DATABASE", "MAKE DATABASE", "INIT DATABASE"],
+        "answer": "CREATE DATABASE"
+    },
+    {
+        "question": "Which keyword removes duplicate results?",
+        "choices": ["DISTINCT", "UNIQUE", "FILTER", "GROUP"],
+        "answer": "DISTINCT"
+    }
+]

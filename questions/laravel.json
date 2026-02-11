@@ -1,0 +1,102 @@
+[
+    {
+        "question": "What is Laravel?",
+        "choices": ["A PHP framework", "A JavaScript library", "A database engine", "A CSS framework"],
+        "answer": "A PHP framework"
+    },
+    {
+        "question": "Which command creates a new Laravel project?",
+        "choices": ["laravel new", "php artisan new", "composer create-project", "php new laravel"],
+        "answer": "composer create-project"
+    },
+    {
+        "question": "Which command starts the local development server?",
+        "choices": ["php artisan serve", "npm run serve", "composer serve", "php start"],
+        "answer": "php artisan serve"
+    },
+    {
+        "question": "Which folder contains Laravel routes?",
+        "choices": ["routes/", "app/routes/", "config/routes/", "resources/routes/"],
+        "answer": "routes/"
+    },
+    {
+        "question": "Which file defines web routes by default?",
+        "choices": ["api.php", "web.php", "routes.php", "index.php"],
+        "answer": "web.php"
+    },
+    {
+        "question": "Which Blade directive is used for loops?",
+        "choices": ["@foreach", "@loop", "@forEach", "@iterate"],
+        "answer": "@foreach"
+    },
+    {
+        "question": "Which command creates a controller?",
+        "choices": ["php artisan make:controller", "php artisan create:controller", "laravel make controller", "php make controller"],
+        "answer": "php artisan make:controller"
+    },
+    {
+        "question": "Which ORM does Laravel use?",
+        "choices": ["Doctrine", "Eloquent", "Hibernate", "Sequelize"],
+        "answer": "Eloquent"
+    },
+    {
+        "question": "Which command runs database migrations?",
+        "choices": ["php artisan migrate", "php artisan db:run", "php migrate", "composer migrate"],
+        "answer": "php artisan migrate"
+    },
+    {
+        "question": "Which file stores environment variables?",
+        "choices": [".env", "config.php", "settings.json", "env.php"],
+        "answer": ".env"
+    },
+    {
+        "question": "Which command creates a model?",
+        "choices": ["php artisan make:model", "php artisan create:model", "laravel make:model", "php make model"],
+        "answer": "php artisan make:model"
+    },
+    {
+        "question": "Which Blade directive prints escaped data?",
+        "choices": ["{!! !!}", "{{ }}", "@print", "@echo"],
+        "answer": "{{ }}"
+    },
+    {
+        "question": "Which middleware handles authentication?",
+        "choices": ["auth", "secure", "login", "verified"],
+        "answer": "auth"
+    },
+    {
+        "question": "Which command clears the application cache?",
+        "choices": ["php artisan cache:clear", "php artisan clear:cache", "composer cache:clear", "php clear cache"],
+        "answer": "php artisan cache:clear"
+    },
+    {
+        "question": "Which directory contains Blade templates?",
+        "choices": ["resources/views", "views/", "app/views", "templates/"],
+        "answer": "resources/views"
+    },
+    {
+        "question": "Which command creates a migration?",
+        "choices": ["php artisan make:migration", "php artisan create:migration", "laravel make:migration", "php make migration"],
+        "answer": "php artisan make:migration"
+    },
+    {
+        "question": "Which method retrieves all records in Eloquent?",
+        "choices": ["getAll()", "all()", "fetch()", "findAll()"],
+        "answer": "all()"
+    },
+    {
+        "question": "Which command rolls back the last migration?",
+        "choices": ["php artisan migrate:rollback", "php artisan rollback", "php artisan migrate:undo", "php rollback"],
+        "answer": "php artisan migrate:rollback"
+    },
+    {
+        "question": "Which helper function generates a URL?",
+        "choices": ["route()", "url()", "path()", "link()"],
+        "answer": "url()"
+    },
+    {
+        "question": "Which command shows all Artisan commands?",
+        "choices": ["php artisan list", "php artisan help", "php artisan commands", "artisan list"],
+        "answer": "php artisan list"
+    }
+]

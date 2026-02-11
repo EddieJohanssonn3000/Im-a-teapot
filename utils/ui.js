@@ -43,7 +43,12 @@ export async function chooseSubject() {
         choices: [
             { name: "- HTTP Status Codes", value: "status" },
             { name: "- PHP", value: "php" },
-            { name: "- Node", value: "node" }
+            { name: "- Laravel", value: "laravel" },
+            { name: "- Node", value: "node" },
+            { name: "- C#", value: "csharp" },
+            { name: "- SQLite", value: "sqlite" },
+            { name: "- HTML & CSS", value: "html-css" },
+            { name: "- Javascript", value: "javascript" }
         ]
     });
 

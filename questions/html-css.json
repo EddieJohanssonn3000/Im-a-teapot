@@ -1,0 +1,102 @@
+[
+    {
+        "question": "What does HTML stand for?",
+        "choices": ["Hyper Text Markup Language", "High Tech Modern Language", "Hyperlinks and Text Markup Language", "Home Tool Markup Language"],
+        "answer": "Hyper Text Markup Language"
+    },
+    {
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "choices": ["<a>", "<link>", "<href>", "<url>"],
+        "answer": "<a>"
+    },
+    {
+        "question": "Which CSS property changes the text color?",
+        "choices": ["font-style", "text-color", "color", "foreground"],
+        "answer": "color"
+    },
+    {
+        "question": "Which HTML tag is used for the largest heading?",
+        "choices": ["<heading>", "<h6>", "<h1>", "<head>"],
+        "answer": "<h1>"
+    },
+    {
+        "question": "Which CSS property controls the space inside an element?",
+        "choices": ["margin", "padding", "border", "spacing"],
+        "answer": "padding"
+    },
+    {
+        "question": "Which HTML element is used to display an image?",
+        "choices": ["<image>", "<img>", "<picture>", "<src>"],
+        "answer": "<img>"
+    },
+    {
+        "question": "Which CSS property changes the background color?",
+        "choices": ["bgcolor", "background-color", "color", "background-style"],
+        "answer": "background-color"
+    },
+    {
+        "question": "Which HTML tag is used to create an unordered list?",
+        "choices": ["<ul>", "<ol>", "<list>", "<li>"],
+        "answer": "<ul>"
+    },
+    {
+        "question": "Which CSS property is used to make text bold?",
+        "choices": ["font-weight", "text-bold", "font-style", "bold"],
+        "answer": "font-weight"
+    },
+    {
+        "question": "Which HTML tag is used to create a paragraph?",
+        "choices": ["<text>", "<p>", "<para>", "<paragraph>"],
+        "answer": "<p>"
+    },
+    {
+        "question": "Which CSS property controls the width of an element?",
+        "choices": ["size", "width", "max-width", "element-width"],
+        "answer": "width"
+    },
+    {
+        "question": "Which HTML tag is used for line breaks?",
+        "choices": ["<break>", "<br>", "<lb>", "<line>"],
+        "answer": "<br>"
+    },
+    {
+        "question": "Which CSS property controls the font size?",
+        "choices": ["text-size", "font-style", "font-size", "size"],
+        "answer": "font-size"
+    },
+    {
+        "question": "Which HTML tag contains meta information about the page?",
+        "choices": ["<meta>", "<body>", "<head>", "<info>"],
+        "answer": "<head>"
+    },
+    {
+        "question": "Which CSS property controls the outer space of an element?",
+        "choices": ["padding", "margin", "border-spacing", "gap"],
+        "answer": "margin"
+    },
+    {
+        "question": "Which HTML tag is used to create a table row?",
+        "choices": ["<tr>", "<td>", "<table-row>", "<row>"],
+        "answer": "<tr>"
+    },
+    {
+        "question": "Which CSS property makes an element a flex container?",
+        "choices": ["display: flex", "position: flex", "flex: true", "container: flex"],
+        "answer": "display: flex"
+    },
+    {
+        "question": "Which HTML attribute provides alternative text for images?",
+        "choices": ["title", "alt", "description", "caption"],
+        "answer": "alt"
+    },
+    {
+        "question": "Which CSS property is used to center text horizontally?",
+        "choices": ["align", "text-align", "center-text", "horizontal-align"],
+        "answer": "text-align"
+    },
+    {
+        "question": "Which HTML tag is used to create a form?",
+        "choices": ["<input>", "<form>", "<fieldset>", "<submit>"],
+        "answer": "<form>"
+    }
+]

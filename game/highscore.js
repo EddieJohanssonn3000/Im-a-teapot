@@ -29,7 +29,7 @@ export function loadHighscore()
 
 
 // ADD TO HIGHSCORE.JSON, SORT AND SAVE TOP 10
-export function addToHighscore(name, score) 
+export function addToHighscore(name, score, subject) 
 {
     let highscoreList = loadHighscore();  // LOAD EXISTING LIST
 
@@ -41,7 +41,8 @@ export function addToHighscore(name, score)
     if (score > 0) {
         highscoreList.push({
             name: name,
-            score: score
+            score: score,
+            subject: subject.toUpperCase()
         });
     }
 
@@ -77,17 +78,17 @@ export function saveHighscore(highscoreList)
 // SHOW HIGHSCORES IN TABLE
 export async function showHighscore(highscoreList) {
     const table = new Table({
-        head: ['RANK', 'NAME', 'SCORE']
+        head: ['RANK', 'NAME', 'SUBJECT', 'SCORE']
     })
 
     let rank = 1;
 
     highscoreList.forEach(element => {
-            table.push([rank++, element.name, element.score]);
+            table.push([rank++, element.name, element.subject, element.score]);
         })
     
     console.log(table.toString());
-
+ 
 
 }
 
