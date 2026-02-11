@@ -1,22 +1,35 @@
 [
   {
     "name": "Eddie",
-    "score": 5
+    "score": 5,
+    "subject": "STATUS"
   },
   {
     "name": "Maria",
-    "score": 5
+    "score": 5,
+    "subject": "HTML-CSS"
+
   },
   {
     "name": "Rune",
-    "score": 4
+    "score": 4,
+    "subject": "C#"
+
+  },
+  {
+    "name": "Marre",
+    "score": 3,
+    "subject": "PHP"
   },
   {
     "name": "Mike",
-    "score": 2
+    "score": 2,
+    "subject": "LARAVEL"
+
   },
   {
-    "name": "John",
-    "score": 1
+    "name": "Sir Edward",
+    "score": 2,
+    "subject": "JAVASCRIPT"
   }
 ]

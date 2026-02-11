@@ -1,0 +1,102 @@
+[
+    {
+        "question": "Which keyword is used to define a class in C#?",
+        "choices": ["class", "struct", "object", "define"],
+        "answer": "class"
+    },
+    {
+        "question": "Which method is the entry point of a C# console application?",
+        "choices": ["Start()", "Run()", "Main()", "Init()"],
+        "answer": "Main()"
+    },
+    {
+        "question": "Which keyword is used to create an object?",
+        "choices": ["create", "new", "make", "object"],
+        "answer": "new"
+    },
+    {
+        "question": "Which keyword is used for inheritance?",
+        "choices": ["extends", "inherits", ":", "implements"],
+        "answer": ":"
+    },
+    {
+        "question": "Which data type stores true/false values?",
+        "choices": ["bool", "int", "string", "binary"],
+        "answer": "bool"
+    },
+    {
+        "question": "Which keyword is used for exception handling?",
+        "choices": ["try", "catch", "throw", "All of the above"],
+        "answer": "All of the above"
+    },
+    {
+        "question": "Which keyword is used to define a constant?",
+        "choices": ["const", "readonly", "static", "fixed"],
+        "answer": "const"
+    },
+    {
+        "question": "Which loop runs at least once?",
+        "choices": ["for", "while", "do-while", "foreach"],
+        "answer": "do-while"
+    },
+    {
+        "question": "Which keyword is used to define an interface?",
+        "choices": ["interface", "abstract", "contract", "implements"],
+        "answer": "interface"
+    },
+    {
+        "question": "Which access modifier makes members accessible everywhere?",
+        "choices": ["private", "protected", "public", "internal"],
+        "answer": "public"
+    },
+    {
+        "question": "Which keyword prevents a class from being inherited?",
+        "choices": ["sealed", "static", "readonly", "private"],
+        "answer": "sealed"
+    },
+    {
+        "question": "Which keyword is used to define a method that can be overridden?",
+        "choices": ["override", "virtual", "abstract", "sealed"],
+        "answer": "virtual"
+    },
+    {
+        "question": "Which collection stores key-value pairs?",
+        "choices": ["List", "Array", "Dictionary", "Queue"],
+        "answer": "Dictionary"
+    },
+    {
+        "question": "Which keyword is used to define a property?",
+        "choices": ["get/set", "property", "var", "value"],
+        "answer": "get/set"
+    },
+    {
+        "question": "Which keyword is used for asynchronous methods?",
+        "choices": ["await", "async", "task", "promise"],
+        "answer": "async"
+    },
+    {
+        "question": "Which type represents a sequence of characters?",
+        "choices": ["char", "text", "string", "varchar"],
+        "answer": "string"
+    },
+    {
+        "question": "Which loop is used to iterate through collections?",
+        "choices": ["for", "foreach", "while", "loop"],
+        "answer": "foreach"
+    },
+    {
+        "question": "Which keyword refers to the current instance?",
+        "choices": ["self", "this", "current", "instance"],
+        "answer": "this"
+    },
+    {
+        "question": "Which keyword is used to import namespaces?",
+        "choices": ["import", "using", "include", "require"],
+        "answer": "using"
+    },
+    {
+        "question": "Which type is used for decimal numbers with high precision?",
+        "choices": ["float", "double", "decimal", "int"],
+        "answer": "decimal"
+    }
+]
