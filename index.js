@@ -20,7 +20,7 @@ async function main() {
             const backChoice = await goBack();
 
             if(backChoice == false) {
-                console.log(displayFiglet("Thanks for playing"));
+                displayFiglet("Thanks for playing");
                 break;
             }
 
@@ -29,12 +29,12 @@ async function main() {
             const backChoice = await goBack();
             
             if(backChoice == false) {
-                console.log(displayFiglet("Thanks for playing"));
+                displayFiglet("Thanks for playing");
                 break;
             }
             
         } else if (choice === "e") {
-            console.log(displayFiglet("Goodbye"));
+            displayFiglet("Goodbye");
             break // WHILE LOOP
         }
     }
